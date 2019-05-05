@@ -23,3 +23,4 @@ Normally this folder is created in **Documents**, you could use follow commands:
     mkdir Documents/project
     cd Documents/project
 
+#### 3. Clone the project
