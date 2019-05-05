@@ -4,7 +4,7 @@ Welcome to the walgprog wiki!
 To run WALGPROG in your machine is advisable for you follow these instructions:
 
 #### 1. Prerequisites
-Firstly you need install these packages
+Firstly you need install these packages:
 
     nodejs
     libpq-dev
@@ -17,4 +17,9 @@ Then, you need install the Bundler and Rails gems using this commands:
     gem install bundler
     gem install rails
 
-#### 2. Clone the project
+#### 2. Create a folder to project and enter it:
+Normally this folder is created in **Documents**, you could use follow commands:
+
+    mkdir Documents/project
+    cd Documents/project
+
