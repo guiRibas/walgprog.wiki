@@ -24,3 +24,12 @@ Normally this folder is created in **Documents**, you could use follow commands:
     cd Documents/project
 
 #### 3. Clone the project
+To clone the project repository, just use this command:
+
+    git@github.com:TSIDW5/walgprog.git
+
+#### 4. Enter in folder of repository
+
+    cd walgprog
+
+#### 5. Install dependencies
