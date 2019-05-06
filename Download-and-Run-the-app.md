@@ -37,13 +37,21 @@ At first, its necessary install all gems of Ruby. So, use this command:
 
     bundle install
 
-#### 6. Set up postgres password
+#### 6. Setup postgres
 Use this command to copy the settings file for connection to the database:
 
     cp config/application.yml.example config/application.yml
 
-After copy the settings file, is necessary change username, password and host.
+After copy the settings file, is necessary change username, password and host in this file.
 
     db.username: postgres
     db.password: postgres
     db.host: localhost
+
+#### 7. Setup mailer
+In the same file of setup postgres you need setup data to mailer. In this project we use the mailtrap.io to send emails.
+
+    mailer.smtp.username: 'username'
+    mailer.smtp.password: 'password'
+
+
