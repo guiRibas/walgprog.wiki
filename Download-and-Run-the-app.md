@@ -2,15 +2,16 @@ Welcome to the walgprog wiki!
 
 # Run locally
 To run WALGPROG in your machine is advisable for you follow these instructions:
+Obs.: Commands started with $ are runned in terminal with no super user (sudo).
 
 #### 1. Prerequisites
 Firstly you need install these packages:
 
-    nodejs
-    libpq-dev
-    postgresql
-    postgresql-contrib
-    imagemagick
+* nodejs
+* libpq-dev
+* postgresql
+* postgresql-contrib
+* imagemagick
 
 Then, you need install the Bundler and Rails gems using this commands:
 
@@ -20,8 +21,8 @@ Then, you need install the Bundler and Rails gems using this commands:
 #### 2. Create a folder to project and enter it:
 Normally this folder is created in Documents, you could use follow commands:
 
-    mkdir Documents/project
-    cd Documents/project
+    $ mkdir Documents/project
+    $ cd Documents/project
 
 #### 3. Clone the project
 To clone the project repository, just use this command:
@@ -54,4 +55,8 @@ In the same file of **Setup postgres** you need setup data to mailer. In this pr
     mailer.smtp.username: 'username'
     mailer.smtp.password: 'password'
 
+#### 8. Create the database and the tables
 
+    rails db:create
+    rails db:migrate
+    rails db:seed
