@@ -80,7 +80,7 @@ Firstly you need go to https://github.com/TSIDW5/walgprog and fork it.
 #### 2. Getting your fork
 You just need access your git profile and find the WALGPROG repository.
 
-#### 3. Clone your fork
+#### 3. Cloning your fork
 Considering you are in the folder of your preference. To start developing, clone your fork using this command:
 
     $ git clone https://github.com/yourUser/walgprog.git
@@ -89,4 +89,4 @@ Considering you are in the folder of your preference. To start developing, clone
 
     cd walgprog
 
-#### 5. Adding reference to 
+#### 5. Adding reference to WALGPROG repository
