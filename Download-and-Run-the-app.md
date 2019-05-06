@@ -2,7 +2,8 @@ Welcome to the walgprog wiki!
 
 # Run locally
 To run WALGPROG in your machine is advisable for you follow these instructions:
-Obs.: Commands started with $ are runned in terminal with no super user (sudo).
+
+**Obs.:** Commands started with $ are runned in terminal with no super user (sudo).
 
 #### 1. Prerequisites
 Firstly you need install these packages:
@@ -15,8 +16,8 @@ Firstly you need install these packages:
 
 Then, you need install the Bundler and Rails gems using this commands:
 
-    gem install bundler
-    gem install rails
+    $ gem install bundler
+    $ gem install rails
 
 #### 2. Create a folder to project and enter it:
 Normally this folder is created in Documents, you could use follow commands:
@@ -27,21 +28,21 @@ Normally this folder is created in Documents, you could use follow commands:
 #### 3. Clone the project
 To clone the project repository, just use this command:
 
-    git@github.com:TSIDW5/walgprog.git
+    $ git@github.com:TSIDW5/walgprog.git
 
 #### 4. Enter in folder of repository
 
-    cd walgprog
+    $ cd walgprog
 
 #### 5. Install dependencies
 At first, its necessary install all gems of Ruby. So, use this command:
 
-    bundle install
+    $ bundle install
 
 #### 6. Setup postgres
 Use this command to copy the settings file for connection to the database:
 
-    cp config/application.yml.example config/application.yml
+    $ cp config/application.yml.example config/application.yml
 
 After copy the settings file, is necessary change username, password and host in this file.
 
@@ -57,6 +58,6 @@ In the same file of **Setup postgres** you need setup data to mailer. In this pr
 
 #### 8. Create the database and the tables
 
-    rails db:create
-    rails db:migrate
-    rails db:seed
+    $ rails db:create
+    $ rails db:migrate
+    $ rails db:seed
