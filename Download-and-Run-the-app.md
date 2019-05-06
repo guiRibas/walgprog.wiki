@@ -1,12 +1,12 @@
 Welcome to the walgprog wiki!
 
 # Run locally
-To run WALGPROG in your machine is advisable for you follow these instructions:
+To run WALGPROG locally follow these instructions:
 
-**Obs.:** Commands started with $ are runned in terminal with no super user (sudo).
+**Obs.:** Commands started with $ are runned on terminal without super user (sudo).
 
-#### 1. Prerequisites
-Firstly you need install these packages:
+#### 1. Requirements
+Firstly install these packages::
 
 * nodejs
 * libpq-dev
@@ -14,49 +14,49 @@ Firstly you need install these packages:
 * postgresql-contrib
 * imagemagick
 
-Then, you need install the Bundler and Rails gems using this commands:
+Now isntall bundler and rails gems using the commands below:
 
     $ gem install bundler
     $ gem install rails
 
-#### 2. Create a folder to project and enter it:
-Normally this folder is created in Documents, you could use follow commands:
+#### 2. Create a new folder and acess it:
+Use the commands below to create and access the new folder:
 
     $ mkdir Documents/project
     $ cd Documents/project
 
 #### 3. Clone the project
-To clone the project repository, just use this command:
+Clone the walgprog project:
 
     $ git clone https://github.com/TSIDW5/walgprog.git
 
-#### 4. Enter in folder of repository
+#### 4. Access the project folder:
 
     $ cd walgprog
 
 #### 5. Install dependencies
-At first, its necessary install all gems of Ruby. So, use this command:
+Install ruby gems:
 
     $ bundle install
 
 #### 6. Setup postgres
-Use this command to copy the settings file for connection to the database:
+Create a file **"application.yml"** using the example **"application.yml.example"**:
 
     $ cp config/application.yml.example config/application.yml
 
-After copy the settings file, is necessary change username, password and host in this file.
+Change **username**, **password** and **host** in application.yml".
 
     db.username: postgres
     db.password: postgres
     db.host: localhost
 
 #### 7. Setup mailer
-In the same file of **Setup postgres** you need setup data to mailer. In this project we use the mailtrap.io to send emails.
+In the same file need setup data to mailer. In this project use the mailtrap.io to send emails.
 
     mailer.smtp.username: 'username'
     mailer.smtp.password: 'password'
 
-#### 8. Create the database and the tables
+#### 8. Create database and tables
 
     $ rails db:create
     $ rails db:migrate
@@ -72,13 +72,15 @@ In the same file of **Setup postgres** you need setup data to mailer. In this pr
 * The public page url is http://localhost:3000/admins
 
 # To contribute
-We hope you are interested in contributing to WALGPROG project. We wait for you!
+We hope you are interested in contributing to **WALGPROG project**. We are waiting for you!
+
+![i want you](https://upload.wikimedia.org/wikipedia/commons/c/c0/I_want_you.jpg)
 
 #### 1. Fork
-Firstly you need go to https://github.com/TSIDW5/walgprog and fork it.
+Access: https://github.com/TSIDW5/walgprog and fork it.
 
 #### 2. Getting your fork
-You just need access your git profile and find the WALGPROG repository.
+Access your git profile and find the WALGPROG repository.
 
 #### 3. Cloning your fork
 Considering you are in the folder of your preference. To start developing, clone your fork using this command:
