@@ -18,7 +18,7 @@ Then, you need install the Bundler and Rails gems using this commands:
     gem install rails
 
 #### 2. Create a folder to project and enter it:
-Normally this folder is created in **Documents**, you could use follow commands:
+Normally this folder is created in Documents, you could use follow commands:
 
     mkdir Documents/project
     cd Documents/project
