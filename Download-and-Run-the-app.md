@@ -68,6 +68,5 @@ In the same file of **Setup postgres** you need setup data to mailer. In this pr
 
 #### 10. Access the application in your browser
 
-The public page url http://localhost:3000
-
-The public page url http://localhost:3000/admins
+* The public page url http://localhost:3000
+* The public page url http://localhost:3000/admins
