@@ -33,3 +33,18 @@ To clone the project repository, just use this command:
     cd walgprog
 
 #### 5. Install dependencies
+At first, its necessary install all gems of Ruby. So, use this command:
+
+    bundle install
+
+#### 6. Set up postgres password
+Use this command to copy the settings file for connection to the database:
+
+    cp config/application.yml.example config/application.yml
+
+After copy the settings file, is necessary change username, password and host.
+
+   database: &database
+   db.username: postgres
+   db.password: postgres
+   db.host: localhost
