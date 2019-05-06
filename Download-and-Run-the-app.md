@@ -49,7 +49,7 @@ After copy the settings file, is necessary change username, password and host in
     db.host: localhost
 
 #### 7. Setup mailer
-In the same file of setup postgres you need setup data to mailer. In this project we use the mailtrap.io to send emails.
+In the same file of **Setup postgres** you need setup data to mailer. In this project we use the mailtrap.io to send emails.
 
     mailer.smtp.username: 'username'
     mailer.smtp.password: 'password'
