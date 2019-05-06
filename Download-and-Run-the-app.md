@@ -28,7 +28,7 @@ Normally this folder is created in Documents, you could use follow commands:
 #### 3. Clone the project
 To clone the project repository, just use this command:
 
-    $ git@github.com:TSIDW5/walgprog.git
+    $ git clone git@github.com:TSIDW5/walgprog.git
 
 #### 4. Enter in folder of repository
 
@@ -70,3 +70,8 @@ In the same file of **Setup postgres** you need setup data to mailer. In this pr
 
 * The public page url http://localhost:3000
 * The public page url http://localhost:3000/admins
+
+# To contribute
+We hope that you'll consider contributing to WALGPROG project. We wait for you!
+
+## Fork
