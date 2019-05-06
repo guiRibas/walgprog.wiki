@@ -19,7 +19,7 @@ Now isntall bundler and rails gems using the commands below:
     $ gem install bundler
     $ gem install rails
 
-#### 2. Create a new folder and acess it:
+#### 2. Create a new folder and access it:
 Use the commands below to create and access the new folder:
 
     $ mkdir Documents/project
