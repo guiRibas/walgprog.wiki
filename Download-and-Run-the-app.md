@@ -61,3 +61,7 @@ In the same file of **Setup postgres** you need setup data to mailer. In this pr
     $ rails db:create
     $ rails db:migrate
     $ rails db:seed
+
+#### 9. Run the application
+
+    $ rails s
