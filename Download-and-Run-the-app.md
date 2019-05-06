@@ -87,6 +87,25 @@ Considering you are in the folder of your preference. To start developing, clone
 
 #### 4. Enter in your fork
 
-    cd walgprog
+    $ cd walgprog
 
-#### 5. Adding reference to WALGPROG repository
+#### 5. Adding reference to main WALGPROG repository
+
+    $ git remote add upstream https://github.com/TSIDW5/walgprog.git
+
+After you run the command above, you could see all repositories in your git instance with this command:
+
+    $ git remote -v
+
+So, probably you will see remotes like this:
+
+    origin	git@github.com:yourUser/walgprog.git (fetch)
+    origin	git@github.com:yourUser/walgprog.git (push)
+    upstream	git@github.com:TSIDW5/walgprog.git (fetch)
+    upstream	git@github.com:TSIDW5/walgprog.git (push)
+
+Where:
+
+1. The **origin** is your fork. So, you have read and write access on this remote.
+2. The **upstream** is the reference to main WALGPROG repository. So, you only have read access on this remote.
+
