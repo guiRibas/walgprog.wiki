@@ -44,7 +44,6 @@ Use this command to copy the settings file for connection to the database:
 
 After copy the settings file, is necessary change username, password and host.
 
-   database: &database
-   db.username: postgres
-   db.password: postgres
-   db.host: localhost
+    db.username: postgres
+    db.password: postgres
+    db.host: localhost
