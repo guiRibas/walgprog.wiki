@@ -1,7 +1,7 @@
 We hope you are interested in contributing to **WALGPROG project**. We are waiting for you!
 
 #### 1. Fork
-Access: https://github.com/TSIDW5/walgprog and fork it.
+Access https://github.com/TSIDW5/walgprog and fork it.
 
 #### 2. Getting your fork
 Access your git profile and find the WALGPROG repository.
@@ -45,8 +45,7 @@ Where:
 
     $ git pull upstream master && git push origin master
 
-3. Create a branch to develop your contributions. 
-* Obs.: Define a name that reminds what you are developing.
+3. Create a branch to develop your contributions. Define a name that reminds what you are developing.
 
     $ git checkout -b name-your-branch
 
