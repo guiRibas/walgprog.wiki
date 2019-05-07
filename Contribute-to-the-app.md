@@ -39,7 +39,7 @@ Where:
 
 1. Go to the master branch
 
-    $ git checkout master
+   $ git checkout master
 
 2. Update the origin and upstream repositories
 
