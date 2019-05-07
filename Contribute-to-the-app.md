@@ -51,4 +51,7 @@ Define a name that reminds what you are developing.
 
     $ git checkout -b name-your-branch
 
-4. 
+**4. Run the tests and check if all tests are green. **
+
+    $ Bundle exec rspec
+    $ rspec
