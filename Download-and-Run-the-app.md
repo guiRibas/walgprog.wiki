@@ -68,3 +68,7 @@ In "application.yml" is necessary setup data to mailer. In this project is used 
 
 * The public page url is http://localhost:3000
 * The public page url is http://localhost:3000/admins
+
+# To contribute
+
+If you have interesting to contribute for this project, please access [this page](https://github.com/guiRibas/walgprog/wiki/Contribute-to-the-app)
