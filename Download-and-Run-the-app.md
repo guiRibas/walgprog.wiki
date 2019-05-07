@@ -74,8 +74,6 @@ In the same file need setup data to mailer. In this project use the mailtrap.io 
 # To contribute
 We hope you are interested in contributing to **WALGPROG project**. We are waiting for you!
 
-![i want you](https://upload.wikimedia.org/wikipedia/commons/c/c0/I_want_you.jpg)
-
 #### 1. Fork
 Access: https://github.com/TSIDW5/walgprog and fork it.
 
@@ -83,7 +81,7 @@ Access: https://github.com/TSIDW5/walgprog and fork it.
 Access your git profile and find the WALGPROG repository.
 
 #### 3. Cloning your fork
-Considering you are in the folder of your preference. To start developing, clone your fork using this command:
+Clone the project in a folder of your preference to start developing:
 
     $ git clone https://github.com/yourUser/walgprog.git
 
@@ -95,11 +93,11 @@ Considering you are in the folder of your preference. To start developing, clone
 
     $ git remote add upstream https://github.com/TSIDW5/walgprog.git
 
-After you run the command above, you could see all repositories in your git instance with this command:
+Show all repositories in your git instance with this command:
 
     $ git remote -v
 
-So, probably you will see remotes like this:
+Result will show remotes like this:
 
     origin	git@github.com:yourUser/walgprog.git (fetch)
     origin	git@github.com:yourUser/walgprog.git (push)
