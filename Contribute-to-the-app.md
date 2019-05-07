@@ -37,11 +37,11 @@ Where:
 
 # Developing your contribution
 
-1. Go to the master branch
+*1. Go to the master branch*
 
     $ git checkout master
 
-2. Update the origin and upstream repositories
+*2. Update the origin and upstream repositories*
 
     $ git pull upstream master && git push origin master
 
