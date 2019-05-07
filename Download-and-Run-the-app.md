@@ -1,4 +1,4 @@
-Welcome to the walgprog wiki!
+Welcome to the Walgprog wiki!
 
 # Run locally
 To run WALGPROG locally follow these instructions:
@@ -6,7 +6,7 @@ To run WALGPROG locally follow these instructions:
 **Obs.:** Commands started with $ are runned on terminal without super user (sudo).
 
 #### 1. Requirements
-Firstly install these packages::
+Firstly install these packages:
 
 * nodejs
 * libpq-dev
@@ -14,7 +14,7 @@ Firstly install these packages::
 * postgresql-contrib
 * imagemagick
 
-Now isntall bundler and rails gems using the commands below:
+Now install bundler and rails gems using the commands below:
 
     $ gem install bundler
     $ gem install rails
@@ -30,7 +30,7 @@ Clone the walgprog project:
 
     $ git clone https://github.com/TSIDW5/walgprog.git
 
-#### 4. Access the project folder:
+#### 4. Access the project folder
 
     $ cd walgprog
 
@@ -44,14 +44,14 @@ Create a file **"application.yml"** using the example **"application.yml.example
 
     $ cp config/application.yml.example config/application.yml
 
-Change **username**, **password** and **host** in application.yml".
+Change **username**, **password** and **host** in "application.yml".
 
     db.username: postgres
     db.password: postgres
     db.host: localhost
 
 #### 7. Setup mailer
-In the same file need setup data to mailer. In this project use the mailtrap.io to send emails.
+In "application.yml" is necessary setup data to mailer. In this project is used the mailtrap.io to send emails.
 
     mailer.smtp.username: 'username'
     mailer.smtp.password: 'password'
