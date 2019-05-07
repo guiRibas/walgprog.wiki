@@ -55,3 +55,28 @@ Define a name that reminds what you are developing.
 
     $ Bundle exec rspec
     $ rspec
+
+## Sending Pull Request
+Pull Request (PR) is used after developing to send a request to add contribution in the main repository. 
+
+**1. Add all changes**
+
+    $ git add .
+
+**2. Commit and set message to define what was done**
+
+    $ git commit -m "message"
+
+**3. Update your local repository from upstream**
+
+    $ git checkout master
+    $ git pull upstream master
+
+**4. Rebase your branch**
+
+    $ git checkout your-branch
+    $ git rebase master
+
+**5. Send your contribution to your repository**
+
+    $ git push -u origin your-branch
