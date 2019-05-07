@@ -71,4 +71,4 @@ In "application.yml" is necessary setup data to mailer. In this project is used 
 
 # To contribute
 
-If you have interesting to contribute for this project, please access [this page](https://github.com/guiRibas/walgprog/wiki/Contribute-to-the-app)
+If you have interesting to contribute for this project, please access [this page](https://github.com/guiRibas/walgprog/wiki/Contribute-to-the-app).
