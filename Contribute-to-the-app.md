@@ -34,3 +34,20 @@ Where:
 
 1. The **origin** is your fork. So, you have read and write access on this remote.
 2. The **upstream** is the reference to main WALGPROG repository. So, you only have read access on this remote.
+
+# Developing your contribution
+
+1. Go to the master branch
+
+    $ git checkout master
+
+2. Update the origin and upstream repositories
+
+    $ git pull upstream master && git push origin master
+
+3. Create a branch to develop your contributions. 
+Obs.: Define a name that reminds what you are developing.
+
+    $ git checkout -b name-your-branch
+
+4. 
