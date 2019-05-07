@@ -1,5 +1,3 @@
-Welcome to the Walgprog wiki!
-
 # Run locally
 To run WALGPROG locally follow these instructions:
 
