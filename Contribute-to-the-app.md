@@ -46,6 +46,7 @@ Where:
     $ git pull upstream master && git push origin master
 
 3. Create a branch to develop your contributions. 
+
 Obs.: Define a name that reminds what you are developing.
 
     $ git checkout -b name-your-branch
