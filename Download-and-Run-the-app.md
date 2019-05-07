@@ -20,8 +20,8 @@ Now install bundler and rails gems using the commands below:
 #### 2. Create a new folder and access it:
 Use the commands below to create and access the new folder:
 
-    $ mkdir Documents/project
-    $ cd Documents/project
+    $ mkdir Workspace
+    $ cd Workspace
 
 #### 3. Clone the project
 Clone the walgprog project:
@@ -49,7 +49,7 @@ Change **username**, **password** and **host** in "application.yml".
     db.host: localhost
 
 #### 7. Setup mailer
-In "application.yml" is necessary setup data to mailer. In this project is used the mailtrap.io to send emails.
+In "application.yml" is necessary setup data to mailer. In this project is used the [mailtrap.io](https://mailtrap.io/) to send emails.
 
     mailer.smtp.username: 'username'
     mailer.smtp.password: 'password'
@@ -59,6 +59,8 @@ In "application.yml" is necessary setup data to mailer. In this project is used 
     $ rails db:create
     $ rails db:migrate
     $ rails db:seed
+    $ rails db:seed:cities
+    $ rails db:seed:institutions
 
 #### 9. Run the application
 
