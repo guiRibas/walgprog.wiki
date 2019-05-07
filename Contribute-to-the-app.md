@@ -53,8 +53,7 @@ Define a name that reminds what you are developing.
 
 **4. Run the tests and check if all tests are green.**
 
-    $ Bundle exec rspec
-    $ rspec
+    $ bundle exec rspec
 
 ## Sending Pull Request
 Pull Request (PR) is used after developing to send a request to add contribution in the main repository. 
