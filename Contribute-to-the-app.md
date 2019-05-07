@@ -1,4 +1,3 @@
-# To contribute
 We hope you are interested in contributing to **WALGPROG project**. We are waiting for you!
 
 #### 1. Fork
